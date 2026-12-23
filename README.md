@@ -5,8 +5,8 @@ Download channel for **NetDash**, an offline network status dashboard for air-ga
 
 ## Download
 
-- Latest build: [netdash.exe](https://github.com/yonguncho/netdash-releases/releases/latest/download/netdash.exe)
-- Checksums: [SHA256SUMS.txt](https://github.com/yonguncho/netdash-releases/releases/latest/download/SHA256SUMS.txt)
+- Latest build: [netdash.exe](https://github.com/choiceguidelab/netdash-releases/releases/latest/download/netdash.exe)
+- Checksums: [SHA256SUMS.txt](https://github.com/choiceguidelab/netdash-releases/releases/latest/download/SHA256SUMS.txt)
 
 Verify the download before running it:
 
@@ -19,7 +19,7 @@ The hash must match the line for `netdash.exe` in `SHA256SUMS.txt`.
 ## More
 
 - Guide and screenshots: <https://choiceguidelab.com/netdash-air-gapped-network-dashboard/>
-- UI preview (sample data only): <https://yonguncho.github.io/netdash-releases/>
-- Release notes: see each entry under [Releases](https://github.com/yonguncho/netdash-releases/releases).
+- UI preview (sample data only): <https://choiceguidelab.github.io/netdash-releases/>
+- Release notes: see each entry under [Releases](https://github.com/choiceguidelab/netdash-releases/releases).
 
 This repository holds release binaries and the preview page only.
